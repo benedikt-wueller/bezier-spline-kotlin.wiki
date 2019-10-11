@@ -2,7 +2,7 @@
 
 Getting Started
 
-Custom Implementation
+Customization
 * Number Helper
 * Vector
 * Bezier Spline
