@@ -18,17 +18,21 @@
 
 ### `addKnot(knot, update)` and `removeKnot(knot, update)`
 
+Adds or removes the given `knot` to the spline.
+
 | Field | Type | Description |
 | ----- | ---- | ----------- |
 | `knot` | `V` | The knot to add to the end of the spline. |
-| `update` | `boolean` | Whether to compute the spline after adding/removing the knot. Defaults to `true`. |
+| `update` | `boolean` | Whether to [update](#update) afterwards. Defaults to `true`. |
 
 ### `addKnots(knots, update)` and `removeKnots(knots, update)`
+
+Adds or removes the given `knots` to the spline.
 
 | Field | Type | Description |
 | ----- | ---- | ----------- |
 | `knots` | `Iterable<V>` | The knots to add to the end of the spline. |
-| `update` | `boolean` | Whether to compute the spline after adding/removing the knots. Defaults to `true`. |
+| `update` | `boolean` | Whether to [update](#update) afterwards. Defaults to `true`. |
 
 ### `update()`
 
