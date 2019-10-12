@@ -17,13 +17,22 @@
 ## Methods
 
 ### `addKnot(knot, update)` and `removeKnot(knot, update)`
-// TODO
+
+| Field | Type | Description |
+| ----- | ---- | ----------- |
+| `knot` | `V` | The knot to add to the end of the spline. |
+| `update` | `boolean` | Whether to compute the spline after adding/removing the knot. Defaults to `true`. |
 
 ### `addKnots(knots, update)` and `removeKnots(knots, update)`
-// TODO
+
+| Field | Type | Description |
+| ----- | ---- | ----------- |
+| `knots` | `Iterable<V>` | The knots to add to the end of the spline. |
+| `update` | `boolean` | Whether to compute the spline after adding/removing the knots. Defaults to `true`. |
 
 ### `update()`
-// TODO
+
+Manually runs computations on the spline, estimating the length, calculating weights and control points.
 
 ### `getLength() : N`
 // TODO
