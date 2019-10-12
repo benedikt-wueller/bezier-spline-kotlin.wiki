@@ -8,6 +8,6 @@ Customization
 * Bezier Spline
 
 Documentation
-* [BezierSpline](../BezierSpline-Documentation)
+* [BezierSpline](./BezierSpline-Documentation)
 * ThomasMatrix
 * Vector
