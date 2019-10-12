@@ -12,3 +12,23 @@
 
 * The more extreme the final bezier spline is constructed, the finer the `resolution` should be. For very smooth splines, the `resolution` can often be reduced significantly.
 * By default the `minWeight` is effectively zero. Adjusting the weighting of the control points can change the construction to varying degrees.
+
+## Methods
+
+### `addKnot` and `removeKnot`
+// TODO
+
+### `addKnots` and `removeKnots`
+// TODO
+
+### `update`
+// TODO
+
+### `getLength`
+// TODO
+
+### `getCoordinatesAt`
+// TODO
+
+### `getTangentAt`
+// TODO
