@@ -1,6 +1,7 @@
 ## Generics
 
 * The generic type `N` represents an object extending `Number`.
+* The generic type `V` represents an object implementing `Vector<N, V>`.
 
 ## Constructor
 
@@ -15,20 +16,20 @@
 
 ## Methods
 
-### `addKnot` and `removeKnot`
+### `addKnot(knot, update)` and `removeKnot(knot, update)`
 // TODO
 
-### `addKnots` and `removeKnots`
+### `addKnots(knots, update)` and `removeKnots(knots, update)`
 // TODO
 
-### `update`
+### `update()`
 // TODO
 
-### `getLength`
+### `getLength() : N`
 // TODO
 
-### `getCoordinatesAt`
+### `getCoordinatesAt(t: N) : V`
 // TODO
 
-### `getTangentAt`
+### `getTangentAt(t: N) : V`
 // TODO
