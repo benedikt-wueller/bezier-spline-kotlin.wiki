@@ -1,6 +1,6 @@
 The vector interface provides a way to generify objects to be used with [`BezierSplines`](./BezierSpline).
 
-**Note**: Vectors are meant to be immutable. Do not change the relevant values after creation. Always create a new vector containing the new values.
+**Note**: Vectors are designed to be immutable. Do not change the relevant values after creation. Always create a new vector containing the new values.
 
 ## Generics
 
