@@ -20,6 +20,8 @@ Returns the normalized vector.
 
 ## Operators
 
+Each operator method returns a _new_ vector with the calculated results. The original vectors are designed to be immutable and should _never_ be modified.
+
 * Addition (`V + V` and `V + N`)
 * Subtraction (`V - V` and `V - N`)
 * Multiplication (`V * V` and `V * N`)
