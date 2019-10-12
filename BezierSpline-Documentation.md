@@ -35,10 +35,21 @@
 Manually runs computations on the spline, estimating the length, calculating weights and control points.
 
 ### `getLength() : N`
-// TODO
+
+Returns the estimated length of the spline.
 
 ### `getCoordinatesAt(t: N) : V`
-// TODO
+
+Returns the coordinates at the given value.
+
+| Field | Type | Description |
+| ----- | ---- | ----------- |
+| `t` | `N` | Percentage of the spline to return the coordinates for. Value from `0` to `1`. |
 
 ### `getTangentAt(t: N) : V`
-// TODO
+
+Returns the tangent at the given value.
+
+| Field | Type | Description |
+| ----- | ---- | ----------- |
+| `t` | `N` | Percentage of the spline to return the tangent for. Value from `0` to `1`. |
