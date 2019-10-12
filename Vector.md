@@ -20,10 +20,7 @@ Returns the normalized vector.
 
 ## Operators
 
-### Addition
-
-### Subtraction
-
-### Multiplication
-
-### Division
+* Addition (`V + V` and `V + N`)
+* Subtraction (`V - V` and `V - N`)
+* Multiplication (`V * V` and `V * N`)
+* Division (`V / V` and `V / N`)
