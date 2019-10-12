@@ -1,7 +1,7 @@
 ## Generics
 
 * The generic type `N` represents an object extending `Number`.
-* The generic type `V` represents an object implementing `Vector<N, V>`.
+* The generic type `V` represents an object implementing [`Vector<N, V>`](./Vector).
 
 ## Constructor
 
