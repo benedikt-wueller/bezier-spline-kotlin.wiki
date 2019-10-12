@@ -1,5 +1,10 @@
 The vector interface provides a way to generify objects to be used with [`BezierSplines`](./BezierSpline).
 
+## Generics
+
+* The generic type `N` represents an object extending `Number`.
+* The generic type `V` represents an object implementing `Vector<N, V>`.
+
 ## Methods
 
 ### `distanceTo(other) : N`
