@@ -8,5 +8,5 @@ Customization
 
 Documentation
 * [BezierSpline](./BezierSpline)
-* ThomasMatrix
 * [Vector](./Vector)
+* ThomasMatrix
