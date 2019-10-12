@@ -52,7 +52,7 @@ Returns the coordinates at the given value.
 
 ### `getTangentAt(t: N) : V`
 
-Returns the tangent at the given value.
+Returns the normalized tangent at the given value.
 
 | Field | Type | Description |
 | ----- | ---- | ----------- |
