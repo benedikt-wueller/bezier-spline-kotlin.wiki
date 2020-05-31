@@ -16,25 +16,23 @@
 
 ## Methods
 
-### `addKnot(knot, update)` and `removeKnot(knot, update)`
+### `addKnot(knot)` and `removeKnot(knot)`
 
 Adds or removes the given `knot` to the spline.
 
 | Field | Type | Description |
 | ----- | ---- | ----------- |
 | `knot` | `V` | The knot to add to the end of the spline. |
-| `update` | `boolean` | Whether to [update](#update) afterwards. Defaults to `true`. |
 
-### `addKnots(knots, update)` and `removeKnots(knots, update)`
+### `addKnots(knots)` and `removeKnots(knots)`
 
 Adds or removes the given `knots` to the spline.
 
 | Field | Type | Description |
 | ----- | ---- | ----------- |
 | `knots` | `Iterable<V>` | The knots to add to the end of the spline. |
-| `update` | `boolean` | Whether to [update](#update) afterwards. Defaults to `true`. |
 
-### `update()`
+### `compute()`
 
 Manually runs computations on the spline, estimating the length, calculating weights and control points.
 
